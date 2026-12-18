@@ -56,8 +56,8 @@ Recognized by IBM leadership, Accenture, and clients for **secure, cost-efficien
 <tr>
 <td align="center"><img src="assets/badges/ms-fundamentals.png" width="110" alt="Fundamentals"/><br/><sub><b>Azure AI Fundamentals</b><br/>AI-900</sub></td>
 <td align="center"><img src="assets/badges/ms-fundamentals.png" width="110" alt="Fundamentals"/><br/><sub><b>Security, Compliance & Identity Fundamentals</b><br/>SC-900</sub></td>
-<td></td>
-<td></td>
+<td align="center"><img src="assets/badges/kusto-detective-agency.png" width="110" alt="Kusto Detective Agency"/><br/><sub><b>Kusto Detective Agency</b></sub></td>
+<td align="center"><img src="assets/badges/claude-code-partner.png" width="110" alt="Claude Partner Badge - Claude Code"/><br/><sub><b>Claude Partner Badge</b><br/>Claude Code</sub></td>
 </tr>
 </table>
 
