@@ -42,20 +42,20 @@ Recognized by IBM leadership, Accenture, and clients for **secure, cost-efficien
 
 <table>
 <tr>
-<td align="center" width="170"><img src="assets/badges/ms-expert.png" width="110" alt="Expert"/><br/><sub><b>Azure Solutions Architect Expert</b><br/>AZ-305 · 2025</sub></td>
-<td align="center" width="170"><img src="assets/badges/github-copilot.png" width="110" alt="GitHub Copilot"/><br/><sub><b>GitHub Copilot</b><br/>GH-300 · 2025</sub></td>
-<td align="center" width="170"><img src="assets/badges/ms-associate.png" width="110" alt="Associate"/><br/><sub><b>Azure AI Apps & Agents Developer Associate</b><br/>2026</sub></td>
-<td align="center" width="170"><img src="assets/badges/ms-associate.png" width="110" alt="Associate"/><br/><sub><b>Azure AI Cloud Developer Associate</b><br/>2026</sub></td>
+<td align="center" width="170"><img src="assets/badges/ms-expert.png" width="110" alt="Expert"/><br/><sub><b>Azure Solutions Architect Expert</b><br/>AZ-305</sub></td>
+<td align="center" width="170"><img src="assets/badges/github-copilot.png" width="110" alt="GitHub Copilot"/><br/><sub><b>GitHub Copilot</b><br/>GH-300</sub></td>
+<td align="center" width="170"><img src="assets/badges/ms-associate.png" width="110" alt="Associate"/><br/><sub><b>Azure AI Apps & Agents Developer Associate</b></sub></td>
+<td align="center" width="170"><img src="assets/badges/ms-associate.png" width="110" alt="Associate"/><br/><sub><b>Azure AI Cloud Developer Associate</b></sub></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/badges/ms-associate.png" width="110" alt="Associate"/><br/><sub><b>Azure Developer Associate</b><br/>AZ-204 · 2023</sub></td>
-<td align="center"><img src="assets/badges/ms-associate.png" width="110" alt="Associate"/><br/><sub><b>Azure Administrator Associate</b><br/>AZ-104 · 2024</sub></td>
-<td align="center"><img src="assets/badges/ms-associate.png" width="110" alt="Associate"/><br/><sub><b>Azure Security Engineer Associate</b><br/>AZ-500 · 2025</sub></td>
-<td align="center"><img src="assets/badges/ms-fundamentals.png" width="110" alt="Fundamentals"/><br/><sub><b>Azure Fundamentals</b><br/>AZ-900 · 2021</sub></td>
+<td align="center"><img src="assets/badges/ms-associate.png" width="110" alt="Associate"/><br/><sub><b>Azure Developer Associate</b><br/>AZ-204</sub></td>
+<td align="center"><img src="assets/badges/ms-associate.png" width="110" alt="Associate"/><br/><sub><b>Azure Administrator Associate</b><br/>AZ-104</sub></td>
+<td align="center"><img src="assets/badges/ms-associate.png" width="110" alt="Associate"/><br/><sub><b>Azure Security Engineer Associate</b><br/>AZ-500</sub></td>
+<td align="center"><img src="assets/badges/ms-fundamentals.png" width="110" alt="Fundamentals"/><br/><sub><b>Azure Fundamentals</b><br/>AZ-900</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="assets/badges/ms-fundamentals.png" width="110" alt="Fundamentals"/><br/><sub><b>Azure AI Fundamentals</b><br/>AI-900 · 2025</sub></td>
-<td align="center"><img src="assets/badges/ms-fundamentals.png" width="110" alt="Fundamentals"/><br/><sub><b>Security, Compliance & Identity Fundamentals</b><br/>SC-900 · 2023</sub></td>
+<td align="center"><img src="assets/badges/ms-fundamentals.png" width="110" alt="Fundamentals"/><br/><sub><b>Azure AI Fundamentals</b><br/>AI-900</sub></td>
+<td align="center"><img src="assets/badges/ms-fundamentals.png" width="110" alt="Fundamentals"/><br/><sub><b>Security, Compliance & Identity Fundamentals</b><br/>SC-900</sub></td>
 <td></td>
 <td></td>
 </tr>
